@@ -11,6 +11,8 @@ cmake -GNinja ^
   -DLLVM_BUILD_TOOLS=ON ^
   -DLLVM_BUILD_UTILS=ON ^
   -DMLIR_ENABLE_BINDINGS_PYTHON=ON ^
+  -DMLIR_PYTHON_SOURCE_INSTALL_DIR=share/mlir/src/python ^
+  -DMLIR_INSTALL_PACKAGE_DIR=lib/cmake/python-mlir ^
   -DPython3_EXECUTABLE="%PYTHON%" ^
   ..\mlir
 
